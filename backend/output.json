@@ -1,0 +1,40 @@
+{
+  "100_Careers Guide Full PDF.pdf": {
+    "class": "Other"
+  },
+  "Aisha_Khan_Resume.pdf": {
+    "class": "Resume",
+    "name": "Aisha Khan",
+    "email": "aisha.khan@example.com",
+    "phone": "+1 (415) 555-0142",
+    "experience_years": 7
+  },
+  "David_Martinez_Resume.pdf": {
+    "class": "Resume",
+    "name": "David Martinez",
+    "email": "david.martinez@example.com",
+    "phone": "+1 (512) 555-0188",
+    "experience_years": 6
+  },
+  "Invoice.pdf": {
+    "class": "Invoice",
+    "invoice_number": "NB-INV-2026-0418",
+    "date": "May 15, 2026",
+    "company": "Northbridge Analytics LLC",
+    "total_amount": 13142.06
+  },
+  "Liam_OConnor_Resume.pdf": {
+    "class": "Resume",
+    "name": "Liam O'Connor",
+    "email": "liam.oconnor@example.com",
+    "phone": "+353 1 555 0173",
+    "experience_years": 4
+  },
+  "Utility_Bill.pdf": {
+    "class": "Utility Bill",
+    "account_number": "GP-4471882-09",
+    "date": "May 12, 2026",
+    "usage_kwh": 532,
+    "amount_due": 184.09
+  }
+}
